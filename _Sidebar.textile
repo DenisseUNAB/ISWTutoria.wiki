@@ -1,11 +1,11 @@
 "Home":https://github.com/DenisseUNAB/ISWTutoria/wiki
-_____________________________
+
 <B>UNIDAD I</B>
 * "CLASE 1":https://github.com/DenisseUNAB/ISWTutoria/wiki/Clase-I
 * "CLASE 2":https://github.com/DenisseUNAB/ISWTutoria/wiki/Clase-II
 * "CLASE 3":https://github.com/DenisseUNAB/ISWTutoria/wiki/Clase-III
 * "CLASE 4":https://github.com/DenisseUNAB/ISWTutoria/wiki/Clase-IV
-_____________________________
-<h4>UNIDAD II</h4>
-"CLASE 5":https://github.com/DenisseUNAB/ISWTutoria/wiki/Clase-V
+
+<B>UNIDAD II</B>
+* "CLASE 5":https://github.com/DenisseUNAB/ISWTutoria/wiki/Clase-V
 

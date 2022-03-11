@@ -1,3 +1,3 @@
 Material Complementario:
 * "TRL":https://github.com/DenisseUNAB/ISWTutoria/raw/69068d17a3d2a3f0ad6d35f817025c32a39b273f/TRL.pdf
-* "ISW para ML"https://github.com/DenisseUNAB/ISWTutoria/raw/3bcb46bc30a1471f498e39e25a2ab5b8dd1b8d43/Software%20Engineering%20for%20Machine%20Learning.pdf
+* "ISW para ML":https://github.com/DenisseUNAB/ISWTutoria/blob/3bcb46bc30a1471f498e39e25a2ab5b8dd1b8d43/Software%20Engineering%20for%20Machine%20Learning.pdf

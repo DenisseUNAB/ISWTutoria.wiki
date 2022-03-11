@@ -1,5 +1,0 @@
-## Bienvenid@s
-
-Temario:
-
-
